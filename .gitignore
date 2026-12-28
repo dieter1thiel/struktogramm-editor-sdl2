@@ -1,0 +1,23 @@
+# Build-Artefakte
+*.o
+*.so
+*.a
+struktogramm
+struktogramm-touch
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+*.apk
+*.aab
+local.properties
+
+# SDL-Android Vendor-Layer (lieber als Submodule oder Releases)
+# android/app/jni/SDL/
+
+# Sonstiges
+.DS_Store
+*.bmp
+.idea/
