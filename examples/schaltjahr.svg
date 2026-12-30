@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 793 1122">
+  <rect x="0" y="0" width="793" height="1122" fill="white"/>
+  <g transform="translate(-46, 242) scale(1.0445)">
+  <rect x="98" y="156" width="652" height="298" fill="none" stroke="black"/>
+  <rect x="100" y="158" width="648" height="42" fill="none" stroke="black"/>
+  <text x="140" y="188" font-family="DejaVu Sans" font-size="12" fill="black">Eingabe Jahr</text>
+  <rect x="100" y="200" width="648" height="168" fill="none" stroke="black"/>
+  <line x1="100" y1="200" x2="424" y2="242" stroke="black"/>
+  <line x1="748" y1="200" x2="424" y2="242" stroke="black"/>
+  <line x1="100" y1="242" x2="748" y2="242" stroke="black"/>
+  <line x1="424" y1="242" x2="424" y2="368" stroke="black"/>
+  <text x="370" y="219" font-family="DejaVu Sans" font-size="12" fill="black">jahr mod 4 == 0?</text>
+  <text x="110" y="233" font-family="DejaVu Sans" font-size="12" fill="black">ja</text>
+  <text x="743" y="232" font-family="DejaVu Sans" font-size="12" fill="black" text-anchor="end">nein</text>
+  <rect x="100" y="242" width="324" height="126" fill="none" stroke="black"/>
+  <line x1="100" y1="242" x2="262" y2="284" stroke="black"/>
+  <line x1="424" y1="242" x2="262" y2="284" stroke="black"/>
+  <line x1="100" y1="284" x2="424" y2="284" stroke="black"/>
+  <line x1="262" y1="284" x2="262" y2="368" stroke="black"/>
+  <text x="198" y="261" font-family="DejaVu Sans" font-size="12" fill="black">jahr mod 100 == 0 ?</text>
+  <text x="110" y="275" font-family="DejaVu Sans" font-size="12" fill="black">ja</text>
+  <text x="419" y="274" font-family="DejaVu Sans" font-size="12" fill="black" text-anchor="end">nein</text>
+  <rect x="424" y="242" width="324" height="42" fill="none" stroke="black"/>
+  <text x="464" y="272" font-family="DejaVu Sans" font-size="12" fill="black">schaltjahr := falsch</text>
+  <rect x="100" y="284" width="162" height="84" fill="none" stroke="black"/>
+  <line x1="100" y1="284" x2="181" y2="326" stroke="black"/>
+  <line x1="262" y1="284" x2="181" y2="326" stroke="black"/>
+  <line x1="100" y1="326" x2="262" y2="326" stroke="black"/>
+  <line x1="181" y1="326" x2="181" y2="368" stroke="black"/>
+  <text x="129" y="303" font-family="DejaVu Sans" font-size="12" fill="black">jahr % 400 ==0?</text>
+  <text x="110" y="317" font-family="DejaVu Sans" font-size="12" fill="black">ja</text>
+  <text x="257" y="316" font-family="DejaVu Sans" font-size="12" fill="black" text-anchor="end">nein</text>
+  <rect x="262" y="284" width="162" height="42" fill="none" stroke="black"/>
+  <text x="302" y="314" font-family="DejaVu Sans" font-size="12" fill="black">schaltjahr := wahr</text>
+  <rect x="100" y="326" width="81" height="42" fill="none" stroke="black"/>
+  <text x="140" y="355" font-family="DejaVu Sans" font-size="12" fill="black">wahr</text>
+  <rect x="181" y="326" width="81" height="42" fill="none" stroke="black"/>
+  <text x="221" y="355" font-family="DejaVu Sans" font-size="12" fill="black">falsch</text>
+  <rect x="100" y="368" width="648" height="84" fill="none" stroke="black"/>
+  <line x1="100" y1="368" x2="424" y2="410" stroke="black"/>
+  <line x1="748" y1="368" x2="424" y2="410" stroke="black"/>
+  <line x1="100" y1="410" x2="748" y2="410" stroke="black"/>
+  <line x1="424" y1="410" x2="424" y2="452" stroke="black"/>
+  <text x="363" y="387" font-family="DejaVu Sans" font-size="12" fill="black">schaltjahr == wahr?</text>
+  <text x="110" y="401" font-family="DejaVu Sans" font-size="12" fill="black">ja</text>
+  <text x="743" y="400" font-family="DejaVu Sans" font-size="12" fill="black" text-anchor="end">nein</text>
+  <rect x="100" y="410" width="324" height="42" fill="none" stroke="black"/>
+  <text x="140" y="440" font-family="DejaVu Sans" font-size="12" fill="black">Ausgabe: Schaltjahr</text>
+  <rect x="424" y="410" width="324" height="42" fill="none" stroke="black"/>
+  <text x="464" y="440" font-family="DejaVu Sans" font-size="12" fill="black">Ausgabe: kein Schaltjahr</text>
+  </g>
+</svg>
